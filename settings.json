@@ -4,6 +4,7 @@
     "editor.formatOnSave": true,
     "editor.suggest.insertMode": "replace",
     "editor.linkedEditing": true,
+    "workbench.activityBar.location": "hidden",
     "javascript.updateImportsOnFileMove.enabled": "always",
     "window.zoomLevel": 0.5,
     "launch": {},
@@ -229,16 +230,5 @@
                 "editor.action.commentLine"
             ]
         },
-    ],
-    "workbench.colorTheme": "Gruvbox Dark (Hard)",
-    "workbench.activityBar.location": "hidden",
-    "qt-core.additionalQtPaths": [
-        {
-            "name": "Qt-5.15.13-linux-g++_from_PATH",
-            "path": "/usr/bin/qtpaths"
-        }
-    ],
-    "qt-cpp.doNotShowCMakePresetWarning": true,
-    "qt-core.doNotAskForDefaultQtInstallationRoot": true,
-    "clangd.path": "/usr/bin/clangd-20"
+    ]
 }
